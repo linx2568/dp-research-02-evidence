@@ -1,0 +1,12 @@
+{
+  "study": "DP-RESEARCH-02",
+  "file": "docs/DP-RESEARCH-02-PREREGISTRATION.md",
+  "bytes": 8579,
+  "sha256": "85B101CE2240358168165A0434576CFA9701475E1275550CF9744A3A7AD86FA2",
+  "sealed_utc": "2026-12-13T07:03:42Z",
+  "t0_utc": "2026-12-13T07:03:07Z",
+  "t1_utc": "2026-12-14T07:03:07Z",
+  "window_hours": 24,
+  "immutable": true,
+  "note": "Hash recorded after preregistration was written; no T0+ rows were read before seal."
+}

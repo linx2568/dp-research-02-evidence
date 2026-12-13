@@ -1,0 +1,88 @@
+{
+  "study": "DP-RESEARCH-02",
+  "generated_utc": "2026-12-13T07:07:51Z",
+  "status": "WAITING_FOR_NEW_COHORT",
+  "preregistration": {
+    "file": "docs/DP-RESEARCH-02-PREREGISTRATION.md",
+    "sha256": "85B101CE2240358168165A0434576CFA9701475E1275550CF9744A3A7AD86FA2",
+    "sealed_utc": "2026-12-13T07:03:42Z",
+    "t0_utc": "2026-12-13T07:03:07Z",
+    "t1_utc": "2026-12-14T07:03:07Z"
+  },
+  "source_data": {
+    "label": "%TEMP%/dp10c/shadow_trades.jsonl",
+    "rows": 571,
+    "bytes": 733811,
+    "sha256": "275ADE9727336A6F9235E00C45AAFF263764095B3E7C71F7719C9631F4F9B344"
+  },
+  "artifacts": [
+    {
+      "path": "docs/DP-RESEARCH-02-PREREGISTRATION.md",
+      "bytes": 8579,
+      "sha256": "85B101CE2240358168165A0434576CFA9701475E1275550CF9744A3A7AD86FA2",
+      "role": "DP-RESEARCH-02-PREREGISTRATION"
+    },
+    {
+      "path": "docs/DP-RESEARCH-02-PREREGISTRATION.json",
+      "bytes": 445,
+      "sha256": "6DD23EB2CF8A23DE4AF66217FD25AEF6B18D15543394477B7A6A9F70C30A3D48",
+      "role": "DP-RESEARCH-02-PREREGISTRATION"
+    },
+    {
+      "path": "docs/DP-RESEARCH-02-REPORT.md",
+      "bytes": 7908,
+      "sha256": "A7BB0691BF2EF87665A367B8DE10A2BFFBEA00DA7D3BC72A54A0A4EA4994AAB9",
+      "role": "DP-RESEARCH-02-REPORT"
+    },
+    {
+      "path": "docs/DP-RESEARCH-02-decisions.csv",
+      "bytes": 410,
+      "sha256": "D11FACFD52C1AFEF229D0DC05F5A927E1CC7E30A3A896F5B6EB92C868F27DF53",
+      "role": "DP-RESEARCH-02-decisions"
+    },
+    {
+      "path": "docs/DP-RESEARCH-02-summary.json",
+      "bytes": 4248,
+      "sha256": "796B4F4AE09018B29972F6BAC5CD9A7F36937B00899601F6A0B3590A8D7DC023",
+      "role": "DP-RESEARCH-02-summary"
+    },
+    {
+      "path": "docs/DP-RESEARCH-02-data-dictionary.md",
+      "bytes": 5175,
+      "sha256": "EB552CE1FEE8AEC587F59AAFBCDD084E09B6A3E4BE6865FE7C2AB49253E9A319",
+      "role": "DP-RESEARCH-02-data-dictionary"
+    },
+    {
+      "path": "docs/DP-RESEARCH-02-LIVE-READINESS.md",
+      "bytes": 3453,
+      "sha256": "6C1B80DD88CF9C86E49D2D6ACC6FC64EEAE5593E1E6E1477969C5E6D3488B7C4",
+      "role": "DP-RESEARCH-02-LIVE-READINESS"
+    },
+    {
+      "path": "tools/research-02/research02.py",
+      "bytes": 15364,
+      "sha256": "3279637F1E77C54E76C8312A9A088331B95B56A59F2ECBD0C2037175B9789606",
+      "role": "research02"
+    },
+    {
+      "path": "tools/research-02/test_research02.py",
+      "bytes": 6148,
+      "sha256": "18388FE2938FED4A0C9827B38F54FD2742E93D57A88E7719C7C12A700F1B9185",
+      "role": "test_research02"
+    }
+  ],
+  "charts": "none; no prospective cohort",
+  "public_paths": "https://github.com/linx2568/dp-research-02-evidence (sanitized copy; no prospective cohort yet)",
+  "production_isolation": [
+    "no SSH to production VPS",
+    "no read/write of production shadow state",
+    "no dp-shadow restart or redeploy",
+    "no dp-live start",
+    "no kill-switch change",
+    "no trading credentials loaded",
+    "no real orders"
+  ],
+  "note": "No T0+ real rows existed at generation; results are not fabricated.",
+  "public_repo": "https://github.com/linx2568/dp-research-02-evidence",
+  "raw_base": "https://raw.githubusercontent.com/linx2568/dp-research-02-evidence/main/docs"
+}

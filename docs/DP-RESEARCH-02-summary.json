@@ -1,0 +1,139 @@
+{
+  "study": "DP-RESEARCH-02",
+  "generated_utc": "2026-12-13T07:05:41Z",
+  "source_data": {
+    "label": "%TEMP%/dp10c/shadow_trades.jsonl",
+    "rows": 571,
+    "bytes": 733811,
+    "sha256": "275ADE9727336A6F9235E00C45AAFF263764095B3E7C71F7719C9631F4F9B344"
+  },
+  "baseline": {
+    "freeze_rows": [
+      1,
+      571
+    ],
+    "legacy_prefix_sha256": "04F9DF0DEC9B792E2A84F47255A54BFB06A71FF7627CAAD1BB50DB4BFC53C9DC",
+    "legacy_prefix_expected": "04F9DF0DEC9B792E2A84F47255A54BFB06A71FF7627CAAD1BB50DB4BFC53C9DC",
+    "legacy_prefix_match": true,
+    "exploratory_sample_sha256": "D1158E8CA92331E75093ACDD892099D203F2AA728694E65C1394D49FCFF15D9C",
+    "exploratory_sample_expected": "D1158E8CA92331E75093ACDD892099D203F2AA728694E65C1394D49FCFF15D9C",
+    "exploratory_sample_match": true,
+    "exploratory_cohort": "rows 532-571; EXPLORATORY / NOT OUT-OF-SAMPLE",
+    "new_rows_after_571": 0
+  },
+  "preregistration": {
+    "t0_utc": "2026-12-13T07:03:07Z",
+    "t1_utc": "2026-12-14T07:03:07Z",
+    "window_hours": 24,
+    "target_unique_windows": 40
+  },
+  "cohort": {
+    "decisions": 0,
+    "unique_slugs": 0,
+    "settled": 0,
+    "pending": 0,
+    "wins": 0,
+    "losses": 0,
+    "hit_rate": null,
+    "wilson_95": null,
+    "utc_dates": {},
+    "independent_utc_dates": 0,
+    "audit_counts": {
+      "in_frozen_exploratory_or_legacy": 571
+    },
+    "status_counts": {
+      "250ms": {},
+      "1000ms": {}
+    },
+    "market_mid_coverage": {
+      "available": 0,
+      "missing": 0
+    },
+    "p_fair_calibration": {
+      "semantics": "selected_side",
+      "status": "NO_COHORT"
+    }
+  },
+  "status": "WAITING_FOR_NEW_COHORT",
+  "parse_errors": [],
+  "p_fair_semantics_evidence": "crates/core/src/shadow.rs:4955-4967 stores eval.p_fair_up for Up and 1.0 - eval.p_fair_up for Down; crates/core/src/strategy_late.rs:1740,1794 documents compute_twap_fair_up_prob_with_floor as P_fair(Up).",
+  "fixtures": "none; this status run uses only the local offline ledger",
+  "baseline_frozen": true,
+  "exploratory_label": "EXPLORATORY / NOT OUT-OF-SAMPLE",
+  "dp_research_01_baseline": {
+    "side_to_winner": "35/40",
+    "pnl_250ms_usdc": "+13.030844",
+    "pnl_1000ms_usdc": "+11.084007",
+    "direction_agree_true": "28/32",
+    "direction_agree_false": "7/8",
+    "sample": "ledger rows 532-571",
+    "use": "baseline reference only; excluded from DP-RESEARCH-02"
+  },
+  "data_field_coverage": {
+    "present_for_new_records": [
+      "slug",
+      "window_start_ms",
+      "window_end_ms",
+      "signal_ts_ms",
+      "elapsed_s",
+      "side",
+      "p_fair",
+      "ask_sig",
+      "other_ask_sig",
+      "cap",
+      "edge",
+      "t0_usd",
+      "s_last_usd",
+      "mu_usd",
+      "sigma_raw",
+      "sigma_eff",
+      "fee_rate",
+      "settled",
+      "winner",
+      "settled_at_ms",
+      "settlement_source",
+      "ref_source",
+      "local_t0",
+      "local_end_twap",
+      "official_price_to_beat",
+      "official_final_price",
+      "twap_error_usd",
+      "direction_agree",
+      "tracks"
+    ],
+    "missing_signal_time_book_fields": [
+      "best_bid",
+      "best_ask",
+      "bid_sig",
+      "book_age_ms",
+      "book_full",
+      "spread",
+      "depth",
+      "ws_generation",
+      "recovery_state",
+      "disconnect_count",
+      "watchdog_count"
+    ],
+    "implication": "market_mid and per-decision book health are not observable from the current ledger schema"
+  },
+  "deterministic_tests": {
+    "command": "python -m unittest discover -s tools/research-02 -v",
+    "tests": 16,
+    "failures": 0,
+    "exit_code": 0,
+    "launcher": "tools/safe-python/Invoke-SafePython.ps1",
+    "profile": "small",
+    "peak_job_mib": 14.76,
+    "log": "%TEMP%/dp-research-02-tests-safe2.jsonl"
+  },
+  "analysis_tool": {
+    "path": "tools/research-02/research02.py",
+    "tests": "tools/research-02/test_research02.py",
+    "status": "event-driven offline; no production access"
+  },
+  "charts": {
+    "generated": [],
+    "reason": "no prospective cohort; charts would be fixture-only and are deliberately not generated"
+  },
+  "live_readiness": "INSUFFICIENT SAMPLE"
+}
